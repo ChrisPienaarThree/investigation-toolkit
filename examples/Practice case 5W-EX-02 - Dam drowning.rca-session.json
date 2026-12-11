@@ -1,8 +1,8 @@
 {
  "format": "rca-session",
  "version": 1,
- "id": "smxh3iey2gecb",
- "created": "2026-12-10T05:07:30.218Z",
+ "id": "smxjd0g0x6xvu",
+ "created": "2026-12-11T19:09:00.321Z",
  "meta": {
   "title": "Contractor worker drowned at an overflowing return-water dam",
   "ref": "5W-EX-02",
@@ -24,67 +24,67 @@
  },
  "facts": [
   {
-   "id": "fmxh3iey2utpq",
+   "id": "fmxjd0g0x6uf4",
    "text": "On 13 and 14 February heavy rain fell in the upper catchment of the north return-water dam.",
    "source": "Timeline"
   },
   {
-   "id": "fmxh3iey2vd8g",
+   "id": "fmxjd0g0xvzig",
    "text": "About 14:30 the inflow raised the dam level quickly and the dam overflowed at the spillway. The pump installation at the dam was flooded.",
    "source": "Timeline"
   },
   {
-   "id": "fmxh3iey2mbbo",
+   "id": "fmxjd0g0xn9pu",
    "text": "About 14:50 the control room operator saw the pump installation flooding and called the engineering manager. The control room noticed only when the pumps were flooding.",
    "source": "Timeline and Case summary"
   },
   {
-   "id": "fmxh3iey2svru",
+   "id": "fmxjd0g0xpukp",
    "text": "The engineering manager asked the owner of a civils contractor on site to help recover the pumps.",
    "source": "Case summary"
   },
   {
-   "id": "fmxh3iey2ctgp",
+   "id": "fmxjd0g0xd82l",
    "text": "The owner brought three workers with no experience of work on water.",
    "source": "Case summary"
   },
   {
-   "id": "fmxh3iey2mgio",
+   "id": "fmxjd0g0xjwfc",
    "text": "About 15:20 two of the workers went out on the dam in an old boat that had stood unused behind the pump station for years. The third worker held a line from the bank.",
    "source": "Timeline and Case summary"
   },
   {
-   "id": "fmxh3iey28osi",
+   "id": "fmxjd0g0x95d8",
    "text": "About 15:30 the current and wind carried the boat towards the spillway, and the line was pulled from the shore attendant's hands.",
    "source": "Timeline"
   },
   {
-   "id": "fmxh3iey2bdst",
+   "id": "fmxjd0g0xs0k1",
    "text": "About 15:35, afraid of going over the wall, both workers left the boat to swim to the bank.",
    "source": "Timeline and Case summary"
   },
   {
-   "id": "fmxh3iey2hea8",
+   "id": "fmxjd0g0xrr53",
    "text": "Worker B reached the bank. Worker A, who could not swim, went under and drowned (about 15:40).",
    "source": "Timeline and Case summary"
   },
   {
-   "id": "fmxh3iey265pp",
+   "id": "fmxjd0g0xo52j",
    "text": "There was no risk assessment or job plan for the work.",
    "source": "Case summary"
   },
   {
-   "id": "fmxh3iey2445h",
+   "id": "fmxjd0g0xyyvk",
    "text": "There were no life jackets and no rescue equipment at the dam.",
    "source": "Case summary"
   },
   {
-   "id": "fmxh3iey24m9x",
+   "id": "fmxjd0g0xvek6",
    "text": "The workers had no training for work on water.",
    "source": "Case summary"
   },
   {
-   "id": "fmxh3iey2uu3l",
+   "id": "fmxjd0g0xxpv2",
    "text": "About 17:30 police divers recovered the body of Worker A.",
    "source": "Timeline"
   }
@@ -92,27 +92,27 @@
  "set": "6M",
  "cats": [
   {
-   "id": "kmxh3iey29n76",
+   "id": "kmxjd0g0xw1lv",
    "name": "People"
   },
   {
-   "id": "kmxh3iey28epv",
+   "id": "kmxjd0g0xwb37",
    "name": "Machine"
   },
   {
-   "id": "kmxh3iey2apx3",
+   "id": "kmxjd0g0xls6i",
    "name": "Method"
   },
   {
-   "id": "kmxh3iey2uncc",
+   "id": "kmxjd0g0xzwiz",
    "name": "Material"
   },
   {
-   "id": "kmxh3iey266wn",
+   "id": "kmxjd0g0xy8l8",
    "name": "Measurement"
   },
   {
-   "id": "kmxh3iey2pue2",
+   "id": "kmxjd0g0xd7s7",
    "name": "Environment"
   }
  ],

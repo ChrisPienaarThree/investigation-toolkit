@@ -1,7 +1,7 @@
 {
  "format": "tripod-beta-case",
  "version": 1,
- "exportedAt": "2026-12-10T05:07:30.347Z",
+ "exportedAt": "2026-12-11T19:09:00.449Z",
  "app": "Istec Training Tripod Beta Investigator",
  "case": {
   "id": "example-dam-drowning",
@@ -810,6 +810,6 @@
    ]
   },
   "log": [],
-  "updatedAt": "2026-12-10T05:07:30.347Z"
+  "updatedAt": "2026-12-11T19:09:00.449Z"
  }
 }
